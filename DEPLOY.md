@@ -29,11 +29,15 @@ Pages 对静态单文件的上限是 25 MiB。构建器会先检查每个发布�
 
 ## GitHub Pages
 
+本站的公开入口已经选用 [试玩放映室](https://thunderxu7-sketch.github.io/indie-playroom/)。八个游戏的源码分别保存在各自私有仓库。本站公开仓库保存站点源码和静态构建，并提供每款的 itch.io 上传包与校验值。
+
 选一个专用仓库，例如 `OWNER/indie-playroom`。免费账户使用公开仓库。准备已配置提交作者的 Git、GitHub CLI 和 rsync，先用 `gh auth login` 登录具有该仓库 Pages 管理及内容写入权限的账户。新仓库可用 `gh repo create OWNER/indie-playroom --public` 创建。
 
 ```sh
 sh github-pages.sh OWNER/indie-playroom
 ```
+
+若已构建并验证 `dist/`，可运行 `sh github-pages.sh OWNER/indie-playroom --prebuilt` 发布同一份文件。
 
 脚本构建站点，将纯静态文件提交到专用 `gh-pages` 分支，以分支根目录为 Pages 来源，并打印站点网址。它会识别此前发布的本站并增量更新。首次发布以 GitHub 的 Pages 构建完成为准。站点发布物含 `.nojekyll`，浏览器存档和资源使用各自子路径。[GitHub Pages 建站](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site) · [Pages API](https://docs.github.com/en/rest/pages/pages)
 

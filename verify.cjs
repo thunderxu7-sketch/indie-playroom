@@ -149,7 +149,7 @@ async function galleries(browser,catalog) {
     await page.locator("#note button[type=submit]").click();
     const copied=await page.evaluate(()=>navigator.clipboard.readText());
     assert.equal(copied,await page.locator("#result").inputValue());
-    assert(copied.includes("1.0.0-rc1") && copied.includes("Harbour") && copied.includes("The fishing preview opened."));
+    assert(copied.includes(catalog.find(game=>game.id==="02").version) && copied.includes("Harbour") && copied.includes("The fishing preview opened."));
     assert.equal(await page.locator("#copied").innerText(),index?"Copied":"已复制");
   }
   const sizes=[];
@@ -182,10 +182,12 @@ async function galleries(browser,catalog) {
 async function downloads(browser,catalog) {
   const context=await browser.newContext({acceptDownloads:true}), p=await context.newPage(), monitor=track(p);
   const expected=await (await p.request.get(url("downloads.json"))).json();
+  const publicGames=await (await p.request.get(url("games.json"))).json();
+  const versions=new Map(publicGames.map(game=>[game.id,game.version]));
   const captured=[];
   for(const g of catalog) for(const platform of ["android","mac"]) {
     const spec=expected[g.id][platform];
-    const local=path.resolve(__dirname,"..",g.repo,"build","1.0.0-rc1",spec.name);
+    const local=path.resolve(__dirname,"..",g.repo,"build",versions.get(g.id),spec.name);
     const original=await fs.readFile(local);
     await p.goto(url("download.html?game="+g.id+"&platform="+platform));
     await p.locator("#save").waitFor({timeout:90000});

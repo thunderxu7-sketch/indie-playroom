@@ -1,0 +1,665 @@
+{
+  "version": "1.0.0-rc2",
+  "hash": "SHA-256",
+  "tree_hash": "Sort file paths by UTF-8 bytes. For each file append lowercase hexadecimal SHA-256, two ASCII spaces, decimal file length, two ASCII spaces, relative path with / separators, LF. SHA-256 of the resulting UTF-8 bytes. No directory entries.",
+  "du_method": "du -sk PROJECT (1 KiB blocks), including .git, ignored files and local builds, measured at final verification.",
+  "games": [
+    {
+      "id": "01",
+      "title": [
+        "浮屿星航：微光手记",
+        "Driftisle Almanac"
+      ],
+      "project": "01-driftisle-almanac",
+      "version": "1.0.0-rc2",
+      "commit": "f037db268560d1b1f2ff8e7a2264676977aed0db",
+      "du_kib": 353836,
+      "artifacts": {
+        "android": {
+          "path": "build/1.0.0-rc2/driftisle-almanac-1.0.0-rc2-arm64.apk",
+          "bytes": 36391428,
+          "sha256": "3970a7f2dcfb01e82636d048983ae2667853788f3c6e2b0746511ef6f496ae99"
+        },
+        "mac": {
+          "path": "build/1.0.0-rc2/driftisle-almanac-1.0.0-rc2-macos.zip",
+          "bytes": 70633300,
+          "sha256": "16a28d4d921702463982bea2b2594d8b75cb94bd9b75b49c490536aabad5161a"
+        },
+        "itch": {
+          "path": "build/web-itch.zip",
+          "bytes": 19296638,
+          "sha256": "cf7d398751ea9ddffa42f5fd1c503b3f42f60271737160de3397f67e51d03cd2"
+        }
+      },
+      "web": {
+        "root": "build/web",
+        "bytes": 21683521,
+        "sha256": "eb1ed73ee45486b90d904d10b05ed8d6631fa5f829307ae116f33f49b678eb1c",
+        "files": [
+          {
+            "path": "index.apple-touch-icon.png",
+            "bytes": 42160,
+            "sha256": "3a30ace764daef89b99272997df828811afcb0170773512f167179f2248bef14"
+          },
+          {
+            "path": "index.audio.position.worklet.js",
+            "bytes": 2973,
+            "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+          },
+          {
+            "path": "index.audio.worklet.js",
+            "bytes": 7298,
+            "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+          },
+          {
+            "path": "index.html",
+            "bytes": 7474,
+            "sha256": "7ed1e1b25200d0de75ed7df1ed231e67d1e2166d3497eef353e6ede0e4242646"
+          },
+          {
+            "path": "index.icon.png",
+            "bytes": 939376,
+            "sha256": "171fc2f6e5542484a28482f93d9170b1722d204e911654ccc6d5abb93d216755"
+          },
+          {
+            "path": "index.js",
+            "bytes": 279815,
+            "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
+          },
+          {
+            "path": "index.pck",
+            "bytes": 10302964,
+            "sha256": "a5926f7314a274f2a910aa3886a3b248ad42c7fc7e5d92f6e4cba9f352dc9f72"
+          },
+          {
+            "path": "index.png",
+            "bytes": 46703,
+            "sha256": "02b3a6de7629c71a6851aae53c09e799eac0dba21d886b40d3e7e82a8713bc47"
+          },
+          {
+            "path": "index.wasm.bin",
+            "bytes": 10054758,
+            "sha256": "2862a06f11ad1579c4ceb764f724013c1e62f8916d5d8d237fe5ee209c76f56e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "02",
+      "title": [
+        "云汐小筑",
+        "Cloudtide Haven"
+      ],
+      "project": "02-cloudtide-haven",
+      "version": "1.0.0-rc2",
+      "commit": "e966f398aa592518a181107b50710604bea2d01c",
+      "du_kib": 472612,
+      "artifacts": {
+        "android": {
+          "path": "build/1.0.0-rc2/cloudtide-haven-1.0.0-rc2-arm64.apk",
+          "bytes": 34488649,
+          "sha256": "af7b1f4865ac5eb3a8df6b4c498aeddb932d3f9f74820f17a599b7fab2ea8d80"
+        },
+        "mac": {
+          "path": "build/1.0.0-rc2/cloudtide-haven-1.0.0-rc2-macos.zip",
+          "bytes": 69813909,
+          "sha256": "fa11f53bf737bc104a0c58f741f79660c1bc3a99ba7e2846716a289b19306d0a"
+        },
+        "itch": {
+          "path": "build/web-itch.zip",
+          "bytes": 18901268,
+          "sha256": "ed0649f03a27bd7d175c73a988a01546fa3feca503ca69c7ad341b43e795a4ad"
+        }
+      },
+      "web": {
+        "root": "build/web",
+        "bytes": 50595797,
+        "sha256": "58d6762a2cfbe03aa3b52b5d0caf3cdf92c4f3e160e568c1b7fad693285d173a",
+        "files": [
+          {
+            "path": "index.apple-touch-icon.png",
+            "bytes": 68583,
+            "sha256": "51a4da8010824ea1d8af69e13499b4e56150fa3d25d03a7e70b2b10b0c63099b"
+          },
+          {
+            "path": "index.audio.position.worklet.js",
+            "bytes": 2973,
+            "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+          },
+          {
+            "path": "index.audio.worklet.js",
+            "bytes": 7298,
+            "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+          },
+          {
+            "path": "index.html",
+            "bytes": 5444,
+            "sha256": "90fe3ce6c3145a4449509c5e4ca20fec71dcf3c2c2aeec0b76ee262ad96ac3bd"
+          },
+          {
+            "path": "index.icon.png",
+            "bytes": 1760774,
+            "sha256": "52fb734d382b2a3917f4fa329eced45c12ae7ecf35b75c6d44f2fe288bcb1f3e"
+          },
+          {
+            "path": "index.js",
+            "bytes": 279815,
+            "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
+          },
+          {
+            "path": "index.pck",
+            "bytes": 8889668,
+            "sha256": "8c63a4a0f10ebf2e635121e0d75b434f87931e371fb271a5030763f0da8fc1c9"
+          },
+          {
+            "path": "index.png",
+            "bytes": 66488,
+            "sha256": "642ff46881b522fc9ea288be23efac3da44eca96e34e81ad5fcd4cbc9fbfc73a"
+          },
+          {
+            "path": "index.wasm",
+            "bytes": 39514754,
+            "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "03",
+      "title": [
+        "纸烬荒原",
+        "Ashpaper Wilds"
+      ],
+      "project": "03-ashpaper-wilds",
+      "version": "1.0.0-rc2",
+      "commit": "6bb0ac9ebbec73777ccd24845969033dc1bec032",
+      "du_kib": 525856,
+      "artifacts": {
+        "android": {
+          "path": "build/1.0.0-rc2/ashpaper-wilds-1.0.0-rc2-arm64.apk",
+          "bytes": 32590952,
+          "sha256": "444e281465ead026ad2fc3af57cd1f1766fee37fb6614d7a1ac839065ac162a8"
+        },
+        "mac": {
+          "path": "build/1.0.0-rc2/ashpaper-wilds-1.0.0-rc2-macos.zip",
+          "bytes": 66541305,
+          "sha256": "5a293b18f8e62bd0ee38d41727f55656f25cb46c59c3b5af6809aba3c88b8558"
+        },
+        "itch": {
+          "path": "build/web-itch.zip",
+          "bytes": 16436430,
+          "sha256": "27d1afbcd5b9c8896f8f08a53e65bfe403b1cf3e8410ae708f1ea5bcb8111757"
+        }
+      },
+      "web": {
+        "root": "build/web",
+        "bytes": 48262164,
+        "sha256": "454c84d9147ed47fbfcf5086cc704cd1eabad5f9227294f7ea9058e3b09ccd28",
+        "files": [
+          {
+            "path": "index.apple-touch-icon.png",
+            "bytes": 22086,
+            "sha256": "28788cc1694278f31bcbcc2af1b184af99e1811f1d919a8ad1407330dd37ae56"
+          },
+          {
+            "path": "index.audio.position.worklet.js",
+            "bytes": 2973,
+            "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+          },
+          {
+            "path": "index.audio.worklet.js",
+            "bytes": 7298,
+            "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+          },
+          {
+            "path": "index.html",
+            "bytes": 1803,
+            "sha256": "c9b71332a0c62dd21a185c2df1be64f03c929157fcf310d46d36cce88e3227ae"
+          },
+          {
+            "path": "index.icon.png",
+            "bytes": 642641,
+            "sha256": "d72315058b0b9b2c4a3743bf3fa3226e4d6347474d907dd8d2c8b1a610eaa077"
+          },
+          {
+            "path": "index.js",
+            "bytes": 279815,
+            "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
+          },
+          {
+            "path": "index.pck",
+            "bytes": 7765492,
+            "sha256": "118012f415bfd57a2bcea129162cbd45122c7999ee8fbbcc29f3ef27fe11517b"
+          },
+          {
+            "path": "index.png",
+            "bytes": 25302,
+            "sha256": "9b317335ee9da665be5819b252ed440a46f9a072ef2842e2cc3bc13b0eb74bae"
+          },
+          {
+            "path": "index.wasm",
+            "bytes": 39514754,
+            "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "04",
+      "title": [
+        "星穹契约：微光旅团",
+        "Starlight Pact"
+      ],
+      "project": "04-starlight-pact",
+      "version": "1.0.0-rc2",
+      "commit": "284dbf332f3dee0dc1bf46a9cb397ce96acfd3c9",
+      "du_kib": 553612,
+      "artifacts": {
+        "android": {
+          "path": "build/1.0.0-rc2/04-starlight-pact-1.0.0-rc2-android-arm64.apk",
+          "bytes": 34334646,
+          "sha256": "5d8c13618584e861f3def306d1339dd0f800ec921e7eabc3169746d4117f3223"
+        },
+        "mac": {
+          "path": "build/1.0.0-rc2/04-starlight-pact-1.0.0-rc2-macos-universal.zip",
+          "bytes": 68220337,
+          "sha256": "3e70c67cd286eceb31ded8a197619bc37e2d265029d087d5febcc6a56a6c7e4d"
+        },
+        "itch": {
+          "path": "build/web-itch.zip",
+          "bytes": 18223108,
+          "sha256": "887680bd9ead0938a9ce0755c464818bf205a9ed3485ec5bf012f3d3d68196c7"
+        }
+      },
+      "web": {
+        "root": "build/web",
+        "bytes": 50096237,
+        "sha256": "d7f8c214810961477887a2b4d7c70d149c5a2e900c260c2149385382d13b385c",
+        "files": [
+          {
+            "path": "FONT-LICENSE.txt",
+            "bytes": 4388,
+            "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+          },
+          {
+            "path": "index.apple-touch-icon.png",
+            "bytes": 36577,
+            "sha256": "71c54b0fdfb37b6d325ece5e7e9b5bb288f597e7464c36151634c4b3e58a8281"
+          },
+          {
+            "path": "index.audio.position.worklet.js",
+            "bytes": 2973,
+            "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+          },
+          {
+            "path": "index.audio.worklet.js",
+            "bytes": 7298,
+            "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+          },
+          {
+            "path": "index.html",
+            "bytes": 5459,
+            "sha256": "f68b99d18cf91f044a76ad9cb297b1cfc2b95b4a22ab6dab87df5209f7d5918b"
+          },
+          {
+            "path": "index.icon.png",
+            "bytes": 864599,
+            "sha256": "fbaaeccceb55546b11480bd54a6616b02a492076a9e39359ffc850fce0262745"
+          },
+          {
+            "path": "index.js",
+            "bytes": 279815,
+            "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
+          },
+          {
+            "path": "index.pck",
+            "bytes": 9341800,
+            "sha256": "b3c624d129298221132bfaca6e26f3d4059900e4784b1d0a51ae02134e6f16d6"
+          },
+          {
+            "path": "index.png",
+            "bytes": 38574,
+            "sha256": "02aa0f8862eeed12f86ff9593025452ba4bcde648b1f02bfbdb1fdc27c4c65e4"
+          },
+          {
+            "path": "index.wasm",
+            "bytes": 39514754,
+            "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "05",
+      "title": [
+        "深渊潜味馆",
+        "Abyss Diver Bistro"
+      ],
+      "project": "05-abyss-diver-bistro",
+      "version": "1.0.0-rc2",
+      "commit": "f9ecfa6b22c6d5c959ef0f61bc3081846e5493dc",
+      "du_kib": 465600,
+      "artifacts": {
+        "android": {
+          "path": "build/1.0.0-rc2/abyss-diver-bistro-1.0.0-rc2-arm64.apk",
+          "bytes": 32640882,
+          "sha256": "2e9d310cd029738a1b81e7ce7ed08ce6cadc23a7826b382bd6166b6038dbbc27"
+        },
+        "mac": {
+          "path": "build/1.0.0-rc2/abyss-diver-bistro-1.0.0-rc2-macos.zip",
+          "bytes": 67748747,
+          "sha256": "4782fddc17ef8e4268218f43947fc0387124060a9cdfdb2135c3ce0a5759c872"
+        },
+        "itch": {
+          "path": "build/web-itch.zip",
+          "bytes": 15329392,
+          "sha256": "77944935b27b7b8197107582e7c67326c6ced67b2099c80f8c750192e1dadc2a"
+        }
+      },
+      "web": {
+        "root": "build/web",
+        "bytes": 47298022,
+        "sha256": "07330a60d4429278a12166999c84791a654b2ffe88535a6861c2f3473523e045",
+        "files": [
+          {
+            "path": "index.apple-touch-icon.png",
+            "bytes": 50553,
+            "sha256": "cd206bbb7a9a7c64f54faa9f9c98e0a0faacff21862fb1db258ed9a4b8a838bd"
+          },
+          {
+            "path": "index.audio.position.worklet.js",
+            "bytes": 2973,
+            "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+          },
+          {
+            "path": "index.audio.worklet.js",
+            "bytes": 7298,
+            "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+          },
+          {
+            "path": "index.html",
+            "bytes": 5587,
+            "sha256": "a20842685b3e4c6ad8097894b471fdf65bdfb4e650251b03f5009261045ec2bd"
+          },
+          {
+            "path": "index.icon.png",
+            "bytes": 61115,
+            "sha256": "9ee8723b80ed6ff4d74c66c406ce848d6147ede92167d55d22a0e5d6dd149947"
+          },
+          {
+            "path": "index.js",
+            "bytes": 279815,
+            "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
+          },
+          {
+            "path": "index.pck",
+            "bytes": 7314812,
+            "sha256": "12a330aff7eec2d9a614970a9f4d8d482bb4e134287fdcec4b20842f9aa3d959"
+          },
+          {
+            "path": "index.png",
+            "bytes": 61115,
+            "sha256": "9ee8723b80ed6ff4d74c66c406ce848d6147ede92167d55d22a0e5d6dd149947"
+          },
+          {
+            "path": "index.wasm",
+            "bytes": 39514754,
+            "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "06",
+      "title": [
+        "潮雾孤屿：戍海之誓",
+        "Mist Isle: Coastwatch"
+      ],
+      "project": "06-mist-isle-tactics",
+      "version": "1.0.0-rc2",
+      "commit": "5dabd5d517814222454eddbaf259b5bbc6084086",
+      "du_kib": 369472,
+      "artifacts": {
+        "android": {
+          "path": "build/1.0.0-rc2/06-mist-isle-tactics-1.0.0-rc2-android-arm64.apk",
+          "bytes": 33836618,
+          "sha256": "b0805dc3cf6200794abfd28bd5b3f7feb33a6291fd41ce8bb5a594c10ea8d365"
+        },
+        "mac": {
+          "path": "build/1.0.0-rc2/06-mist-isle-tactics-1.0.0-rc2-macos-universal.zip",
+          "bytes": 67786171,
+          "sha256": "b16e6bd5e26d9c0f55a1c68b52462187014472e707a86c0a961dcb6297693981"
+        },
+        "itch": {
+          "path": "build/web-itch.zip",
+          "bytes": 17823571,
+          "sha256": "a7dfba72a8ada1a39c9dd6e7cb36bb3881383f0a84d7dcd94356213a9fe65612"
+        }
+      },
+      "web": {
+        "root": "build/web",
+        "bytes": 49667913,
+        "sha256": "af55331a0cceb28cd243fe8a6c42fee8198a457536ce2379388b5394c51ae984",
+        "files": [
+          {
+            "path": "index.apple-touch-icon.png",
+            "bytes": 28278,
+            "sha256": "effb06b55f9943a6b14e7f817e7df73040e30a48377cc30c3faf49f6cc62d6fa"
+          },
+          {
+            "path": "index.audio.position.worklet.js",
+            "bytes": 2973,
+            "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+          },
+          {
+            "path": "index.audio.worklet.js",
+            "bytes": 7298,
+            "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+          },
+          {
+            "path": "index.html",
+            "bytes": 2543,
+            "sha256": "42ef4ac18591631a47abf6f27046c523de6c757185815851c8fc4d6cdb2273a8"
+          },
+          {
+            "path": "index.icon.png",
+            "bytes": 683973,
+            "sha256": "a77623bb0b2859c94d4b968713bb77304cf97dfdfeaac61544364f620de2b36a"
+          },
+          {
+            "path": "index.js",
+            "bytes": 279815,
+            "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
+          },
+          {
+            "path": "index.pck",
+            "bytes": 9117960,
+            "sha256": "01462c3ce8aa2297c03ada07cbd2080dc8cdebd004e72710a82e6df6c11dc242"
+          },
+          {
+            "path": "index.png",
+            "bytes": 30319,
+            "sha256": "fa2f715ba24537ed60d8f63139ac2f63b5b43221bc195d8596d788eb0461161b"
+          },
+          {
+            "path": "index.wasm",
+            "bytes": 39514754,
+            "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "07",
+      "title": [
+        "星晷裂塔",
+        "Sundered Spire"
+      ],
+      "project": "07-sundered-spire",
+      "version": "1.0.0-rc2",
+      "commit": "dc436120df248db4ea1c043ccf6341592d53b500",
+      "du_kib": 390996,
+      "artifacts": {
+        "android": {
+          "path": "build/1.0.0-rc2/07-sundered-spire-1.0.0-rc2.apk",
+          "bytes": 36783511,
+          "sha256": "5f4f374fff3e1b23de301e1d2fe2b64615e747ac3a88b8dc2ff6f7aa73df9037"
+        },
+        "mac": {
+          "path": "build/1.0.0-rc2/07-sundered-spire-1.0.0-rc2-macOS.zip",
+          "bytes": 71698758,
+          "sha256": "34f40941d3859db42fd0851b26616b2bcaf3a7d80b452c4e3a87bf213e02f3c8"
+        },
+        "itch": {
+          "path": "build/web-itch.zip",
+          "bytes": 20966336,
+          "sha256": "298e7d0dbb35ea32e43927a9b4367b435dff44aa44c30d921e6b4aa548ba3387"
+        }
+      },
+      "web": {
+        "root": "build/web",
+        "bytes": 52923788,
+        "sha256": "beec4d7933add6f6df8025b448094457c2ca7f2512b4154ce88878141dfa324c",
+        "files": [
+          {
+            "path": "index.apple-touch-icon.png",
+            "bytes": 39007,
+            "sha256": "155a5a24bbff8bd946f082e685bae43df85c7bf00c8113faa7fe1deb10557a8c"
+          },
+          {
+            "path": "index.audio.position.worklet.js",
+            "bytes": 2973,
+            "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+          },
+          {
+            "path": "index.audio.worklet.js",
+            "bytes": 7298,
+            "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+          },
+          {
+            "path": "index.html",
+            "bytes": 2405,
+            "sha256": "7d72f03704f9e9914b8dce4c32ebaed818c888f644225fa9a23398d0d3472655"
+          },
+          {
+            "path": "index.icon.png",
+            "bytes": 50404,
+            "sha256": "fbe77d8930d1db068519829b57655f4ff9af2235b329bd7ffde7f431893f6c78"
+          },
+          {
+            "path": "index.js",
+            "bytes": 279815,
+            "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
+          },
+          {
+            "path": "index.pck",
+            "bytes": 12976728,
+            "sha256": "9dc0d804dd93c0681bd9dafc6e1f5b2c3267e861df5c51e2a5fb9568e97e5700"
+          },
+          {
+            "path": "index.png",
+            "bytes": 50404,
+            "sha256": "fbe77d8930d1db068519829b57655f4ff9af2235b329bd7ffde7f431893f6c78"
+          },
+          {
+            "path": "index.wasm",
+            "bytes": 39514754,
+            "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "08",
+      "title": [
+        "太素山海录",
+        "Taisu Immortal"
+      ],
+      "project": "08-taisu-immortal",
+      "version": "1.0.0-rc2",
+      "commit": "af0f8e26b7cb75489d83eb474c25a83f5abc5062",
+      "du_kib": 491196,
+      "artifacts": {
+        "android": {
+          "path": "build/1.0.0-rc2/taisu-immortal-1.0.0-rc2-arm64.apk",
+          "bytes": 34043899,
+          "sha256": "dfc3229e357e8e77f8f82d81ab981fb03d79590fa7afd2d9ef5c25898471cc9d"
+        },
+        "mac": {
+          "path": "build/1.0.0-rc2/taisu-immortal-1.0.0-rc2-macos.zip",
+          "bytes": 69457593,
+          "sha256": "3b37248c319e5bd6ef19c6108345876bf1c39a60b470f623041406a0eb60a4ca"
+        },
+        "itch": {
+          "path": "build/web-itch.zip",
+          "bytes": 18548220,
+          "sha256": "3f18880d1baebb3113d75eb1d4a7f8dffed3d3fe2cc75cb5e428fb74f035ffc0"
+        }
+      },
+      "web": {
+        "root": "build/web",
+        "bytes": 50318310,
+        "sha256": "395df5c11e4cd43e4a8e975a52aa13f737a257f134fb08fc2d0d0089f6a26a3a",
+        "files": [
+          {
+            "path": "index.apple-touch-icon.png",
+            "bytes": 65320,
+            "sha256": "c035e6d5a1daed6711ead763cb8dee2f93de103be6cf3a2e505dede90ab0a8ff"
+          },
+          {
+            "path": "index.audio.position.worklet.js",
+            "bytes": 2973,
+            "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+          },
+          {
+            "path": "index.audio.worklet.js",
+            "bytes": 7298,
+            "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+          },
+          {
+            "path": "index.html",
+            "bytes": 2511,
+            "sha256": "5e401466f5060cd8a721020b4f8190b5af2e85ce9efaa35fe042b6ffa553cc4f"
+          },
+          {
+            "path": "index.icon.png",
+            "bytes": 1753278,
+            "sha256": "67c3bce695324c33256a0d677f97ecc8b21608a8e9a47b1d659dda0ffa2662d9"
+          },
+          {
+            "path": "index.js",
+            "bytes": 279815,
+            "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
+          },
+          {
+            "path": "index.pck",
+            "bytes": 8629796,
+            "sha256": "91da414ba5d920439ffbd40fec4bb604520dfb244cdbac443a09692b532515b2"
+          },
+          {
+            "path": "index.png",
+            "bytes": 62565,
+            "sha256": "708d34bf06d96ccc3ece427c2197015ec91e4d07138a3a84cacd696fa2eb3dc8"
+          },
+          {
+            "path": "index.wasm",
+            "bytes": 39514754,
+            "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+          }
+        ]
+      }
+    }
+  ],
+  "site": {
+    "root": "dist",
+    "files": 548,
+    "bytes": 405215398,
+    "max_file_bytes": 2306465,
+    "tree_sha256": "232ec1fdfbf3c0e1367d0bf2780b0dfda0efba41e779f5b90c86e998bb81389f",
+    "zip": {
+      "path": "showcase-itch.zip",
+      "bytes": 401504465,
+      "sha256": "26ae8ba85f37d1ca7c0dd529218b6eccd97d4538675d7fe152617c756d1f2169"
+    }
+  }
+}
