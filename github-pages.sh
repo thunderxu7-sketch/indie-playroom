@@ -6,7 +6,10 @@ case "$repo" in */*) ;; *) echo "Expected OWNER/REPO" >&2; exit 2;; esac
 here=$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd)
 case "${2:-}" in
   '') python3 "$here/build.py" ;;
-  --prebuilt) test -s "$here/dist/downloads.json" && test -s "$here/dist/games.json" ;;
+  --prebuilt)
+    test -s "$here/dist/downloads.json"
+    test -s "$here/dist/games.json"
+    ;;
   *) echo "Expected --prebuilt or no second argument." >&2; exit 2 ;;
 esac
 gh api "repos/$repo" --silent
@@ -37,4 +40,9 @@ fi
 if ! gh api "repos/$repo/pages" --silent 2>/dev/null; then
   printf '%s' '{"build_type":"legacy","source":{"branch":"gh-pages","path":"/"}}' | gh api --method POST "repos/$repo/pages" --input - --silent
 fi
-gh api "repos/$repo/pages" --jq 'select(.source.branch == "gh-pages" and .source.path == "/") | .html_url'
+pages_url=$(gh api "repos/$repo/pages" --jq 'select(.source.branch == "gh-pages" and .source.path == "/") | .html_url')
+if [ -z "$pages_url" ]; then
+  echo "Pages is configured to publish from another source." >&2
+  exit 1
+fi
+printf '%s\n' "$pages_url"

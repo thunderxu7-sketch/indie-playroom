@@ -70,6 +70,10 @@ async function isolate(browser,catalog) {
     for(const [x,y] of clicks[game.id]) {await page.mouse.click(x,y,{delay:80});await sleep(game.id==="07"?700:350);}
     await page.keyboard.press("Space"); await sleep(300);
     await page.keyboard.press("Escape");
+    if(game.id==="03") {
+      await sleep(450);
+      await page.mouse.click(438,253,{delay:120});
+    }
     if(game.id==="02") {
       await sleep(350);await page.mouse.click(478,227);await sleep(350);
       await page.mouse.click(477,426);await sleep(350);await page.mouse.click(894,40);await sleep(500);

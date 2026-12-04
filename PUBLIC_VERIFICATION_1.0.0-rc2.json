@@ -1,0 +1,554 @@
+{
+  "release": "1.0.0-rc2",
+  "public_site": "https://thunderxu7-sketch.github.io/indie-playroom/",
+  "device": "Android API 36 arm64 emulator",
+  "games": [
+    {
+      "id": "01",
+      "build_commit": "f037db268560d1b1f2ff8e7a2264676977aed0db",
+      "android": {
+        "version_from": 6,
+        "version_to": 7,
+        "save_bytes": 2366,
+        "save_digest": "97c3af270ce81bad2c3efe5d8bc3b4e127dc6d3ab8933270985b524852ac4759",
+        "same_uid": true,
+        "same_certificate": true,
+        "v2_and_v3": true,
+        "runtime_errors": []
+      },
+      "macos": {
+        "strict_signature": true,
+        "signature_type": "ad hoc",
+        "architectures": [
+          "arm64",
+          "x86_64"
+        ],
+        "old_save_and_independent_reload": [
+          {
+            "read": true,
+            "version": "1.0.0-rc1",
+            "write": true,
+            "slot_sha256": "f95a8b8ce2c89d855f4baa822ca915a254420e565df4f724776efa5fe33ff0f5",
+            "phase": "persist"
+          },
+          {
+            "read": true,
+            "version": "1.0.0-rc2",
+            "write": true,
+            "slot_sha256": "f95a8b8ce2c89d855f4baa822ca915a254420e565df4f724776efa5fe33ff0f5",
+            "phase": "persist"
+          },
+          {
+            "read": true,
+            "version": "1.0.0-rc2",
+            "write": null,
+            "slot_sha256": "f95a8b8ce2c89d855f4baa822ca915a254420e565df4f724776efa5fe33ff0f5",
+            "phase": "reload"
+          }
+        ]
+      },
+      "direct_downloads": {
+        "android": {
+          "name": "01-android.apk",
+          "bytes": 36391428,
+          "sha256": "3970a7f2dcfb01e82636d048983ae2667853788f3c6e2b0746511ef6f496ae99",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/01-android.apk"
+        },
+        "mac": {
+          "name": "01-macos.zip",
+          "bytes": 70633300,
+          "sha256": "16a28d4d921702463982bea2b2594d8b75cb94bd9b75b49c490536aabad5161a",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/01-macos.zip"
+        },
+        "itch": {
+          "name": "01-itch.zip",
+          "bytes": 19296638,
+          "sha256": "cf7d398751ea9ddffa42f5fd1c503b3f42f60271737160de3397f67e51d03cd2",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/01-itch.zip"
+        }
+      }
+    },
+    {
+      "id": "02",
+      "build_commit": "e966f398aa592518a181107b50710604bea2d01c",
+      "android": {
+        "version_from": 5,
+        "version_to": 6,
+        "save_bytes": 795,
+        "save_digest": "2945142c66a120f738b023bc540f39b0462ae3cf84537e07fedf0522efbc3e1b",
+        "same_uid": true,
+        "same_certificate": true,
+        "v2_and_v3": true,
+        "runtime_errors": [],
+        "inventory_restored_and_saved_again": true
+      },
+      "macos": {
+        "strict_signature": true,
+        "signature_type": "ad hoc",
+        "architectures": [
+          "arm64",
+          "x86_64"
+        ],
+        "old_save_and_independent_reload": [
+          {
+            "read": true,
+            "version": "1.0.0-rc1",
+            "write": true,
+            "slot_sha256": "2945142c66a120f738b023bc540f39b0462ae3cf84537e07fedf0522efbc3e1b",
+            "phase": "persist"
+          },
+          {
+            "read": true,
+            "version": "1.0.0-rc2",
+            "write": true,
+            "slot_sha256": "2945142c66a120f738b023bc540f39b0462ae3cf84537e07fedf0522efbc3e1b",
+            "phase": "persist"
+          },
+          {
+            "read": true,
+            "version": "1.0.0-rc2",
+            "write": null,
+            "slot_sha256": "2945142c66a120f738b023bc540f39b0462ae3cf84537e07fedf0522efbc3e1b",
+            "phase": "reload"
+          }
+        ]
+      },
+      "direct_downloads": {
+        "android": {
+          "name": "02-android.apk",
+          "bytes": 34488649,
+          "sha256": "af7b1f4865ac5eb3a8df6b4c498aeddb932d3f9f74820f17a599b7fab2ea8d80",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/02-android.apk"
+        },
+        "mac": {
+          "name": "02-macos.zip",
+          "bytes": 69813909,
+          "sha256": "fa11f53bf737bc104a0c58f741f79660c1bc3a99ba7e2846716a289b19306d0a",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/02-macos.zip"
+        },
+        "itch": {
+          "name": "02-itch.zip",
+          "bytes": 18901268,
+          "sha256": "ed0649f03a27bd7d175c73a988a01546fa3feca503ca69c7ad341b43e795a4ad",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/02-itch.zip"
+        }
+      }
+    },
+    {
+      "id": "03",
+      "build_commit": "6bb0ac9ebbec73777ccd24845969033dc1bec032",
+      "android": {
+        "version_from": 12,
+        "version_to": 13,
+        "save_bytes": 1539,
+        "save_digest": "329365f7389bade890efc5a3b91a2999b96ce9c00b8b493b5d53536ea0ad2ce5",
+        "same_uid": true,
+        "same_certificate": true,
+        "v2_and_v3": true,
+        "runtime_errors": []
+      },
+      "macos": {
+        "strict_signature": true,
+        "signature_type": "ad hoc",
+        "architectures": [
+          "arm64",
+          "x86_64"
+        ],
+        "old_save_and_independent_reload": [
+          {
+            "read": true,
+            "version": "1.0.0-rc1",
+            "write": 0,
+            "slot_sha256": "c5a1b29eeb722c7ec81fbc941d360e0927a42722b6cbee27fd19dabdf413afd6",
+            "phase": "persist"
+          },
+          {
+            "read": true,
+            "version": "1.0.0-rc2",
+            "write": 0,
+            "slot_sha256": "c5a1b29eeb722c7ec81fbc941d360e0927a42722b6cbee27fd19dabdf413afd6",
+            "phase": "persist"
+          },
+          {
+            "read": true,
+            "version": "1.0.0-rc2",
+            "write": null,
+            "slot_sha256": "c5a1b29eeb722c7ec81fbc941d360e0927a42722b6cbee27fd19dabdf413afd6",
+            "phase": "reload"
+          }
+        ]
+      },
+      "direct_downloads": {
+        "android": {
+          "name": "03-android.apk",
+          "bytes": 32590952,
+          "sha256": "444e281465ead026ad2fc3af57cd1f1766fee37fb6614d7a1ac839065ac162a8",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/03-android.apk"
+        },
+        "mac": {
+          "name": "03-macos.zip",
+          "bytes": 66541305,
+          "sha256": "5a293b18f8e62bd0ee38d41727f55656f25cb46c59c3b5af6809aba3c88b8558",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/03-macos.zip"
+        },
+        "itch": {
+          "name": "03-itch.zip",
+          "bytes": 16436430,
+          "sha256": "27d1afbcd5b9c8896f8f08a53e65bfe403b1cf3e8410ae708f1ea5bcb8111757",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/03-itch.zip"
+        }
+      }
+    },
+    {
+      "id": "04",
+      "build_commit": "284dbf332f3dee0dc1bf46a9cb397ce96acfd3c9",
+      "android": {
+        "version_from": 4,
+        "version_to": 5,
+        "save_bytes": 2182,
+        "save_digest": "df5ee6313ff471b703dcb5af6e3c372666d47374c36bb2151ebbb4793ee3665b",
+        "same_uid": true,
+        "same_certificate": true,
+        "v2_and_v3": true,
+        "runtime_errors": []
+      },
+      "macos": {
+        "strict_signature": true,
+        "signature_type": "ad hoc",
+        "architectures": [
+          "arm64",
+          "x86_64"
+        ],
+        "old_save_and_independent_reload": [
+          {
+            "read": true,
+            "version": "1.0.0-rc1",
+            "write": true,
+            "slot_sha256": "2df0bb0317ec5e9cdd35139fc733297c3128e247325759c0b2f27e6c4499e759",
+            "phase": "persist"
+          },
+          {
+            "read": true,
+            "version": "1.0.0-rc2",
+            "write": true,
+            "slot_sha256": "2df0bb0317ec5e9cdd35139fc733297c3128e247325759c0b2f27e6c4499e759",
+            "phase": "persist"
+          },
+          {
+            "read": true,
+            "version": "1.0.0-rc2",
+            "write": null,
+            "slot_sha256": "2df0bb0317ec5e9cdd35139fc733297c3128e247325759c0b2f27e6c4499e759",
+            "phase": "reload"
+          }
+        ]
+      },
+      "direct_downloads": {
+        "android": {
+          "name": "04-android.apk",
+          "bytes": 34334646,
+          "sha256": "5d8c13618584e861f3def306d1339dd0f800ec921e7eabc3169746d4117f3223",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/04-android.apk"
+        },
+        "mac": {
+          "name": "04-macos.zip",
+          "bytes": 68220337,
+          "sha256": "3e70c67cd286eceb31ded8a197619bc37e2d265029d087d5febcc6a56a6c7e4d",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/04-macos.zip"
+        },
+        "itch": {
+          "name": "04-itch.zip",
+          "bytes": 18223108,
+          "sha256": "887680bd9ead0938a9ce0755c464818bf205a9ed3485ec5bf012f3d3d68196c7",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/04-itch.zip"
+        }
+      }
+    },
+    {
+      "id": "05",
+      "build_commit": "f9ecfa6b22c6d5c959ef0f61bc3081846e5493dc",
+      "android": {
+        "version_from": 10,
+        "version_to": 11,
+        "save_bytes": 1348,
+        "save_digest": "821230a5234751ed6283003705116d8935603040d4209372c947883847422093",
+        "same_uid": true,
+        "same_certificate": true,
+        "v2_and_v3": true,
+        "runtime_errors": []
+      },
+      "macos": {
+        "strict_signature": true,
+        "signature_type": "ad hoc",
+        "architectures": [
+          "arm64",
+          "x86_64"
+        ],
+        "old_save_and_independent_reload": [
+          {
+            "read": true,
+            "version": "1.0.0-rc1",
+            "write": true,
+            "slot_sha256": "6190f8c0ade1d307ef3b063f28abdf21855187a27d17bf175bf477a923fdff3e",
+            "phase": "persist"
+          },
+          {
+            "read": true,
+            "version": "1.0.0-rc2",
+            "write": true,
+            "slot_sha256": "6190f8c0ade1d307ef3b063f28abdf21855187a27d17bf175bf477a923fdff3e",
+            "phase": "persist"
+          },
+          {
+            "read": true,
+            "version": "1.0.0-rc2",
+            "write": null,
+            "slot_sha256": "6190f8c0ade1d307ef3b063f28abdf21855187a27d17bf175bf477a923fdff3e",
+            "phase": "reload"
+          }
+        ]
+      },
+      "direct_downloads": {
+        "android": {
+          "name": "05-android.apk",
+          "bytes": 32640882,
+          "sha256": "2e9d310cd029738a1b81e7ce7ed08ce6cadc23a7826b382bd6166b6038dbbc27",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/05-android.apk"
+        },
+        "mac": {
+          "name": "05-macos.zip",
+          "bytes": 67748747,
+          "sha256": "4782fddc17ef8e4268218f43947fc0387124060a9cdfdb2135c3ce0a5759c872",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/05-macos.zip"
+        },
+        "itch": {
+          "name": "05-itch.zip",
+          "bytes": 15329392,
+          "sha256": "77944935b27b7b8197107582e7c67326c6ced67b2099c80f8c750192e1dadc2a",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/05-itch.zip"
+        }
+      }
+    },
+    {
+      "id": "06",
+      "build_commit": "5dabd5d517814222454eddbaf259b5bbc6084086",
+      "android": {
+        "version_from": 9,
+        "version_to": 10,
+        "save_bytes": 1341,
+        "save_digest": "f391f1478d42ca9f32e03502ba8ed835d7a7adf556d01bac303917db0744caf3",
+        "same_uid": true,
+        "same_certificate": true,
+        "v2_and_v3": true,
+        "runtime_errors": []
+      },
+      "macos": {
+        "strict_signature": true,
+        "signature_type": "ad hoc",
+        "architectures": [
+          "arm64",
+          "x86_64"
+        ],
+        "old_save_and_independent_reload": [
+          {
+            "read": true,
+            "version": "1.0.0-rc1",
+            "write": true,
+            "slot_sha256": "f391f1478d42ca9f32e03502ba8ed835d7a7adf556d01bac303917db0744caf3",
+            "phase": "persist"
+          },
+          {
+            "read": true,
+            "version": "1.0.0-rc2",
+            "write": true,
+            "slot_sha256": "f391f1478d42ca9f32e03502ba8ed835d7a7adf556d01bac303917db0744caf3",
+            "phase": "persist"
+          },
+          {
+            "read": true,
+            "version": "1.0.0-rc2",
+            "write": null,
+            "slot_sha256": "f391f1478d42ca9f32e03502ba8ed835d7a7adf556d01bac303917db0744caf3",
+            "phase": "reload"
+          }
+        ]
+      },
+      "direct_downloads": {
+        "android": {
+          "name": "06-android.apk",
+          "bytes": 33836618,
+          "sha256": "b0805dc3cf6200794abfd28bd5b3f7feb33a6291fd41ce8bb5a594c10ea8d365",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/06-android.apk"
+        },
+        "mac": {
+          "name": "06-macos.zip",
+          "bytes": 67786171,
+          "sha256": "b16e6bd5e26d9c0f55a1c68b52462187014472e707a86c0a961dcb6297693981",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/06-macos.zip"
+        },
+        "itch": {
+          "name": "06-itch.zip",
+          "bytes": 17823571,
+          "sha256": "a7dfba72a8ada1a39c9dd6e7cb36bb3881383f0a84d7dcd94356213a9fe65612",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/06-itch.zip"
+        }
+      }
+    },
+    {
+      "id": "07",
+      "build_commit": "dc436120df248db4ea1c043ccf6341592d53b500",
+      "android": {
+        "version_from": 9,
+        "version_to": 10,
+        "save_bytes": 655,
+        "save_digest": "db3876b3b45b8ffaad7cdbbc848e3c94ea9a2d36bca9389d6e0611ee50138268",
+        "same_uid": true,
+        "same_certificate": true,
+        "v2_and_v3": true,
+        "runtime_errors": []
+      },
+      "macos": {
+        "strict_signature": true,
+        "signature_type": "ad hoc",
+        "architectures": [
+          "arm64",
+          "x86_64"
+        ],
+        "old_save_and_independent_reload": [
+          {
+            "read": true,
+            "version": "1.0.0-rc1",
+            "write": true,
+            "slot_sha256": "bd11c638e4b043d552886793d190248601a7bfc69d99c37c8eb31cc319bdbf0f",
+            "phase": "persist"
+          },
+          {
+            "read": true,
+            "version": "1.0.0-rc2",
+            "write": true,
+            "slot_sha256": "f8aa7d64ed59d0f2f1985bc56b262ed1198bbdbb471551bac17c904bbdbde195",
+            "phase": "persist"
+          },
+          {
+            "read": true,
+            "version": "1.0.0-rc2",
+            "write": null,
+            "slot_sha256": "f8aa7d64ed59d0f2f1985bc56b262ed1198bbdbb471551bac17c904bbdbde195",
+            "phase": "reload"
+          }
+        ]
+      },
+      "direct_downloads": {
+        "android": {
+          "name": "07-android.apk",
+          "bytes": 36783511,
+          "sha256": "5f4f374fff3e1b23de301e1d2fe2b64615e747ac3a88b8dc2ff6f7aa73df9037",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/07-android.apk"
+        },
+        "mac": {
+          "name": "07-macos.zip",
+          "bytes": 71698758,
+          "sha256": "34f40941d3859db42fd0851b26616b2bcaf3a7d80b452c4e3a87bf213e02f3c8",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/07-macos.zip"
+        },
+        "itch": {
+          "name": "07-itch.zip",
+          "bytes": 20966336,
+          "sha256": "298e7d0dbb35ea32e43927a9b4367b435dff44aa44c30d921e6b4aa548ba3387",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/07-itch.zip"
+        }
+      }
+    },
+    {
+      "id": "08",
+      "build_commit": "af0f8e26b7cb75489d83eb474c25a83f5abc5062",
+      "android": {
+        "version_from": 13,
+        "version_to": 14,
+        "save_bytes": 22352,
+        "save_digest": "cde3d17742bcae9d2aaffbcd7f7f5c4a2970b74c82b2bc03da4e18c4ba78e32c",
+        "same_uid": true,
+        "same_certificate": true,
+        "v2_and_v3": true,
+        "runtime_errors": []
+      },
+      "macos": {
+        "strict_signature": true,
+        "signature_type": "ad hoc",
+        "architectures": [
+          "arm64",
+          "x86_64"
+        ],
+        "old_save_and_independent_reload": [
+          {
+            "read": true,
+            "version": "1.0.0-rc1",
+            "write": true,
+            "slot_sha256": "cde3d17742bcae9d2aaffbcd7f7f5c4a2970b74c82b2bc03da4e18c4ba78e32c",
+            "phase": "persist"
+          },
+          {
+            "read": true,
+            "version": "1.0.0-rc2",
+            "write": true,
+            "slot_sha256": "cde3d17742bcae9d2aaffbcd7f7f5c4a2970b74c82b2bc03da4e18c4ba78e32c",
+            "phase": "persist"
+          },
+          {
+            "read": true,
+            "version": "1.0.0-rc2",
+            "write": null,
+            "slot_sha256": "cde3d17742bcae9d2aaffbcd7f7f5c4a2970b74c82b2bc03da4e18c4ba78e32c",
+            "phase": "reload"
+          }
+        ]
+      },
+      "direct_downloads": {
+        "android": {
+          "name": "08-android.apk",
+          "bytes": 34043899,
+          "sha256": "dfc3229e357e8e77f8f82d81ab981fb03d79590fa7afd2d9ef5c25898471cc9d",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/08-android.apk"
+        },
+        "mac": {
+          "name": "08-macos.zip",
+          "bytes": 69457593,
+          "sha256": "3b37248c319e5bd6ef19c6108345876bf1c39a60b470f623041406a0eb60a4ca",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/08-macos.zip"
+        },
+        "itch": {
+          "name": "08-itch.zip",
+          "bytes": 18548220,
+          "sha256": "3f18880d1baebb3113d75eb1d4a7f8dffed3d3fe2cc75cb5e428fb74f035ffc0",
+          "url": "https://github.com/thunderxu7-sketch/indie-playroom/releases/download/v1.0.0-rc2/08-itch.zip"
+        }
+      }
+    }
+  ],
+  "web": {
+    "public_play": {
+      "started": 8,
+      "reopened": 8,
+      "errors": 0,
+      "independent_storage_checks": 84
+    },
+    "rc1_to_rc2_same_origin": {
+      "started": 8,
+      "reopened": 8,
+      "errors": 0,
+      "independent_storage_checks": 84
+    },
+    "public_browser_version": "158.0.8127.108",
+    "public_gallery": {
+      "bilingual_preview_checks": 48,
+      "errors": 0
+    },
+    "downloads_agree_with_local": {
+      "native_downloads_from_site": 16,
+      "direct_release_downloads": 24
+    }
+  },
+  "known_limitations": [
+    "Chrome 158 touch long-press for original glyph lines in 07 behaves the same in RC1 and RC2. Tapping the View Inscription button works with touch."
+  ]
+}
