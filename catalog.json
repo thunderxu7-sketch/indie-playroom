@@ -1,0 +1,250 @@
+[
+  {
+    "id": "05",
+    "repo": "05-abyss-diver-bistro",
+    "title": [
+      "深渊潜味馆",
+      "Abyss Diver Bistro"
+    ],
+    "tags": [
+      "潜水 · 餐厅经营",
+      "Diving · Management"
+    ],
+    "intro": [
+      "白天进热泉裂谷收熔珠，晚上和员工一起为五星灯塔星宴掌勺。",
+      "Dive for thermal pearls, then work the dinner rush with your crew and cook for a five-star feast."
+    ],
+    "minutes": "20–30",
+    "clipNames": [
+      [
+        "捕鱼与礁蟹破甲",
+        "跑堂与斟茶",
+        "潮报与海带林"
+      ],
+      [
+        "Reef crab",
+        "Dinner rush",
+        "Glow-kelp forest"
+      ]
+    ],
+    "poster": "02",
+    "mount": "/userfs/深渊潜味馆"
+  },
+  {
+    "id": "06",
+    "repo": "06-mist-isle-tactics",
+    "title": [
+      "潮雾孤屿：戍海之誓",
+      "Mist Isle: Coastwatch"
+    ],
+    "tags": [
+      "海岛 · 即时战术",
+      "Islands · Tactics"
+    ],
+    "intro": [
+      "沿八座潮岛点亮烽台，调两营人马挡住镇海灯塔前的旗舰。",
+      "Read the tide across eight islands and command two companies against the admiral at the last lighthouse."
+    ],
+    "minutes": "10–20",
+    "clipNames": [
+      [
+        "盾卫冲撞",
+        "四兵迎船",
+        "72 人混战"
+      ],
+      [
+        "Cliff charge",
+        "Incoming fleet",
+        "72-unit battle"
+      ]
+    ],
+    "poster": "03",
+    "mount": "/userfs/潮雾孤屿：戍海之誓"
+  },
+  {
+    "id": "07",
+    "repo": "07-sundered-spire",
+    "title": [
+      "星晷裂塔",
+      "Sundered Spire"
+    ],
+    "tags": [
+      "观察 · 语言解谜",
+      "Observation · Puzzles"
+    ],
+    "intro": [
+      "读懂三种语序，在织窗旁解开灯结，让隔绝的三座城重新应答。",
+      "Decipher three scripts and count the knots in a woven sky to reconnect three cities."
+    ],
+    "minutes": "30–60",
+    "clipNames": [
+      [
+        "陶字首译",
+        "引钟潜行",
+        "两岸传声"
+      ],
+      [
+        "First translation",
+        "Bell patrol",
+        "Two-shore relay"
+      ]
+    ],
+    "poster": "02",
+    "mount": "/userfs/星晷裂塔"
+  },
+  {
+    "id": "03",
+    "repo": "03-ashpaper-wilds",
+    "title": [
+      "纸烬荒原",
+      "Ashpaper Wilds"
+    ],
+    "tags": [
+      "营地 · 志怪生存",
+      "Survival · Folklore"
+    ],
+    "intro": [
+      "从三个守炉人中选一位，借纸鹤穿行四季，收集三道纹修复古灯。",
+      "Choose a survivor, ride a paper crane across four seasons and restore the lamp with three seals."
+    ],
+    "minutes": "35–45",
+    "clipNames": [
+      [
+        "采集建造",
+        "第三夜守炉",
+        "霜面无常"
+      ],
+      [
+        "Build a camp",
+        "Third night",
+        "Frost Judge"
+      ]
+    ],
+    "poster": "04",
+    "mount": "/userfs/AshpaperWilds"
+  },
+  {
+    "id": "08",
+    "repo": "08-taisu-immortal",
+    "title": [
+      "太素山海录",
+      "Taisu Immortal"
+    ],
+    "tags": [
+      "修仙 · 弹幕",
+      "Cultivation · Bullet hell"
+    ],
+    "intro": [
+      "沿三州修行，靠战斗、宗门或交易凝成金丹，再带一项天命转世。",
+      "Cross three provinces. Fight, run sect errands or trade for a Golden Core, then carry one fate into a new life."
+    ],
+    "minutes": "15–25",
+    "clipNames": [
+      [
+        "宗门月报",
+        "流派弹幕",
+        "渡劫改格"
+      ],
+      [
+        "Sect dispatch",
+        "Battle arts",
+        "Three fates"
+      ]
+    ],
+    "poster": "05",
+    "mount": "/userfs/太素山海录"
+  },
+  {
+    "id": "01",
+    "repo": "01-driftisle-almanac",
+    "title": [
+      "浮屿星航：微光手记",
+      "Driftisle Almanac"
+    ],
+    "tags": [
+      "浮岛 · 治愈经营",
+      "Floating islands · Gardening"
+    ],
+    "intro": [
+      "种田、寄信、跑三港，在居民记得你送过的礼物时，一起点亮第五盏灯。",
+      "Grow crops, deliver letters to three ports and light the fifth lantern with neighbours who remember your gifts."
+    ],
+    "minutes": "20–30",
+    "clipNames": [
+      [
+        "苗圃浇灌",
+        "风铃浅滩",
+        "极光浮岛"
+      ],
+      [
+        "Tend the garden",
+        "Windchime Shoal",
+        "Aurora isle"
+      ]
+    ],
+    "poster": "02",
+    "mount": "/userfs/DriftisleAlmanac"
+  },
+  {
+    "id": "02",
+    "repo": "02-cloudtide-haven",
+    "title": [
+      "云汐小筑",
+      "Cloudtide Haven"
+    ],
+    "tags": [
+      "海岛 · 建造生活",
+      "Island life · Building"
+    ],
+    "intro": [
+      "搭一座海边小屋，将蓝图寄给另一本手记，再和三座小岛的邻居筹备灯塔庆典。",
+      "Build a coastal home, share its blueprint between journals and help the island neighbours light the lighthouse."
+    ],
+    "minutes": "20–30",
+    "clipNames": [
+      [
+        "海港漫步",
+        "海钓提竿",
+        "蓝图建造"
+      ],
+      [
+        "Harbour walk",
+        "Fishing off the pier",
+        "Blueprint building"
+      ]
+    ],
+    "poster": "01",
+    "mount": "/userfs/godot/app_userdata/云汐小筑"
+  },
+  {
+    "id": "04",
+    "repo": "04-starlight-pact",
+    "title": [
+      "星穹契约：微光旅团",
+      "Starlight Pact"
+    ],
+    "tags": [
+      "伙伴 · 动作冒险",
+      "Companions · Action RPG"
+    ],
+    "intro": [
+      "在三片荒野与星灵缔约，抓住弹反时机，与队友引发双元素连携。",
+      "Befriend spirits across three regions. Time a parry and switch partners to combine two elements."
+    ],
+    "minutes": "20–30",
+    "clipNames": [
+      [
+        "原野刻印",
+        "星渊战斗",
+        "庄园星谱台"
+      ],
+      [
+        "Meadow sigil",
+        "Rift battle",
+        "Estate star chart"
+      ]
+    ],
+    "poster": "02",
+    "mount": "/userfs/星穹契约：微光旅团"
+  }
+]
