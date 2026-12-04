@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#151d2c">
+<title>星晷裂塔</title>
+<style>
+html, body, canvas { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+body { background: #151d2c; color: #eadbbc; font: 1rem system-ui, sans-serif; }
+canvas { display: block; outline: none; touch-action: none; }
+#loading { position: fixed; inset: 0; display: grid; place-content: center; gap: 1rem; justify-items: center; text-align: center; background: #151d2c; padding: 1rem; }
+#loading[hidden] { display: none; } #loading img { width: 96px; border-radius: 14px; }
+progress { width: 12rem; accent-color: #dabb75; }
+</style>
+<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+
+</head>
+<body>
+<canvas id="canvas" tabindex="0" aria-label="星晷裂塔 · Sundered Spire"></canvas>
+<div id="loading" role="status"><img src="index.png" alt=""><span id="message">正在展开游记 · Opening the journal</span><progress></progress></div>
+<noscript>请启用 JavaScript 来运行试玩。 Enable JavaScript to play.</noscript>
+<script src="../../wasm-loader.js" data-assets="{&quot;index.wasm&quot;:{&quot;size&quot;:39514754,&quot;parts&quot;:[&quot;1399ea28a9bc6617a512fc1ec0288eb9112df640e700d6fb031e759a68e4f2b1&quot;,&quot;e6c94b295e5a536fe232103726741b686746d40e41163acbe8f6315fc1772fc6&quot;,&quot;161427caa83df3681e4ba5b077e45e0496ad6b64f4d1b8a1f04625bf3020da98&quot;,&quot;911ee02ee82bbaf6f43adbcf6470836bb10e050f205256e119fd58e49e3628ac&quot;,&quot;8a260cb67ca23940e5c52ec38eae902da041371c26f642c291cdd6c55be91eb0&quot;],&quot;type&quot;:&quot;application/wasm&quot;},&quot;index.pck&quot;:{&quot;size&quot;:12976728,&quot;parts&quot;:[&quot;a2264d789357076ff14c831d97f4d3cc7bf5e54c113b968cbcca37c7368f11cd&quot;,&quot;7e4d096b0dbd0d0eb3cfc3465a0e4f3d7754f94ffaee6fec3a248cecbfe7da6d&quot;,&quot;597a2e7e97311e355afe79f184378e6331be44886ea3738cdf4595e8d78b2418&quot;,&quot;8340d3a664580c113302fc100b2da46df15a734bc94e76e30f920da37aecba4d&quot;,&quot;8fbee57b6aa57592f8300ce0242a646f04262db59ed17fe3a957e78d222cdb62&quot;,&quot;c1226d271d06fcb63cd8783f2f249c073532dfe6f295f7e5baaaa9203942fdaa&quot;],&quot;type&quot;:&quot;application/octet-stream&quot;}}"></script>
+<script src="index.js"></script>
+<script>
+"use strict";
+const config = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":12976728,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+config.persistentPaths = ["/userfs/星晷裂塔"];
+const loading = document.getElementById("loading");
+const meter = loading.querySelector("progress");
+const canvas = document.getElementById("canvas");
+async function start() {
+    const missing = Engine.getMissingFeatures({threads: false});
+    if (missing.length) throw new Error(missing.join(" · "));
+    const engine = new Engine(config);
+    await engine.startGame({canvas, onProgress(loaded, total) {
+        if (total > 0) { meter.max = total; meter.value = loaded; }
+    }});
+    loading.hidden = true;
+    canvas.focus();
+}
+start().catch(error => {
+    meter.hidden = true;
+    document.getElementById("message").textContent = "无法载入试玩 · Could not open the journal. " + error.message;
+    console.error(error);
+});
+</script>
+</body>
+</html>
+

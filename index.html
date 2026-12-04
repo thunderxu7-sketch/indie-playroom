@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="八款独立游戏的试玩合集，支持浏览器即玩、Android 和 macOS。">
+<title>试玩放映室 · Indie Playroom</title><link rel="icon" href="media/05/icon.png"><link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script></head>
+<body><header><div class="wrap top"><a class="brand" href="index.html" aria-label="试玩放映室 · Indie Playroom"><span class="brandmark" aria-hidden="true">▶</span><span>Indie Playroom</span></a><nav><a href="#feedback" data-text="notes">试玩反馈</a><button type="button" id="lang" lang="en">English</button></nav></div></header>
+<main class="wrap"><section class="intro"><h1 data-text="title">试玩放映室</h1><p data-text="intro">八款独立游戏，点开就玩。也可以下载到 Android 或 Mac，慢慢探索。</p></section>
+<section id="cards" aria-label="Games" class="cards" aria-busy="true"></section>
+<p id="loadError" role="alert"></p>
+<section class="feedback" id="feedback"><div><h2 data-text="notes">试玩反馈</h2><p data-text="feedbackIntro">记下让你想再玩一次的瞬间，或卡住的那一步。复制成 Markdown 后，就可以分享给开发者。</p></div>
+<form id="note"><div class="fields"><label><span data-text="game">游戏</span><select id="game" required></select></label>
+<label><span data-text="platform">试玩平台</span><select id="platform"><option value="Web">Web</option><option value="Android">Android</option><option value="macOS">macOS</option></select></label>
+<label class="wide"><span data-text="device">设备及浏览器</span><input id="device" maxlength="160"></label>
+<label class="wide"><span data-text="scene">玩到哪里</span><input id="scene" maxlength="200"></label>
+<label class="wide"><span data-text="detail">你的体验或问题</span><textarea id="detail" rows="3" maxlength="5000" required></textarea></label></div>
+<div class="feedback-actions"><button class="primary" type="submit" data-text="copy">复制 Markdown 反馈</button><span id="copied" role="status"></span></div>
+<textarea id="result" aria-label="Markdown" readonly hidden rows="6"></textarea></form></section>
+</main><footer class="wrap" data-text="storage">试玩进度保存在当前设备的浏览器中。请从同一网址继续。</footer>
+<noscript>请启用 JavaScript 浏览试玩站。 Enable JavaScript to play.</noscript></body></html>

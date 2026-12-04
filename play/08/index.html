@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>太素山海录 · Taisu Immortal</title>
+
+<style>
+html,body{height:100%;margin:0;background:#263b38;color:#f2edda;font:16px system-ui,sans-serif}
+canvas{display:block;width:100%;height:100%;outline:0;touch-action:none}
+#loading{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:16px;background:#263b38;text-align:center;padding:1rem}
+#loading[hidden]{display:none} #loading img{width:92px;height:92px;border-radius:20%} progress{width:min(13rem,60vw);accent-color:#d6b578}
+</style>
+<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+
+</head>
+<body>
+<canvas id="canvas" tabindex="0" aria-label="太素山海录 · Taisu Immortal"></canvas>
+<div id="loading" role="status"><img src="index.png" alt=""><span id="message">正在入山 · Loading the mountains</span><progress id="progress"></progress></div>
+<noscript>请开启 JavaScript。 Enable JavaScript to play.</noscript>
+<script src="../../wasm-loader.js" data-assets="{&quot;index.wasm&quot;:{&quot;size&quot;:39514754,&quot;parts&quot;:[&quot;1399ea28a9bc6617a512fc1ec0288eb9112df640e700d6fb031e759a68e4f2b1&quot;,&quot;e6c94b295e5a536fe232103726741b686746d40e41163acbe8f6315fc1772fc6&quot;,&quot;161427caa83df3681e4ba5b077e45e0496ad6b64f4d1b8a1f04625bf3020da98&quot;,&quot;911ee02ee82bbaf6f43adbcf6470836bb10e050f205256e119fd58e49e3628ac&quot;,&quot;8a260cb67ca23940e5c52ec38eae902da041371c26f642c291cdd6c55be91eb0&quot;],&quot;type&quot;:&quot;application/wasm&quot;},&quot;index.pck&quot;:{&quot;size&quot;:8629796,&quot;parts&quot;:[&quot;ca30c08efe9d0303c14d704ae9d6a94be539fb88f65175300d0a50ffbfb8e4b6&quot;,&quot;37441c1dd3adee415fbdba7209b5775700bb2db45395d4387769188ffe351343&quot;,&quot;a331636f7143749702fa22875d084d1c79de87b97ce325d192f04d4865ab1f67&quot;,&quot;8ce1175bc98099c42ea3798e3b2531d460c4dd43ace94115048f3695e08f0176&quot;],&quot;type&quot;:&quot;application/octet-stream&quot;}}"></script>
+<script src="index.js"></script>
+<script>
+const config = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":8629796,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+// Each game owns its IDBFS mount when several games run on the showcase origin.
+// Godot Web resolves user:// under the application name regardless of UI locale.
+config.persistentPaths = ['/userfs/太素山海录'];
+config.ensureCrossOriginIsolationHeaders = false;
+const runtime = new Engine(config);
+const loading = document.querySelector('#loading');
+const progress = document.querySelector('#progress');
+const canvas = document.querySelector('#canvas');
+async function start() {
+    const missing = Engine.getMissingFeatures({ threads: false });
+    if (missing.length) throw Error(missing.join(', '));
+    await runtime.startGame({canvas, onProgress(current,total) {
+        if (total > 0) { progress.max=total; progress.value=current; }
+    }});
+    loading.hidden = true;
+    canvas.focus({preventScroll:true});
+}
+start().catch(error => {
+    document.querySelector('#message').textContent='启动失败 · Could not start: '+error.message;
+    progress.hidden=true;
+    console.error(error);
+});
+</script>
+</body>
+</html>
+

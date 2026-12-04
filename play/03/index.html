@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>纸烬荒原 · Ashpaper Wilds</title>
+<style>
+html,body,canvas{margin:0;width:100%;height:100%;overflow:hidden;background:#26332f}canvas{display:block;touch-action:none;outline:none}
+#status{position:absolute;inset:0;display:grid;place-content:center;color:#eee3c8;text-align:center;font:16px system-ui}progress{margin:1rem auto;accent-color:#bb7753}
+</style>
+<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+
+</head>
+<body><canvas id="canvas" tabindex="0"></canvas><div id="status" role="status"><span>展开荒原 · Opening the wilds</span><progress></progress></div>
+<script src="../../wasm-loader.js" data-assets="{&quot;index.wasm&quot;:{&quot;size&quot;:39514754,&quot;parts&quot;:[&quot;1399ea28a9bc6617a512fc1ec0288eb9112df640e700d6fb031e759a68e4f2b1&quot;,&quot;e6c94b295e5a536fe232103726741b686746d40e41163acbe8f6315fc1772fc6&quot;,&quot;161427caa83df3681e4ba5b077e45e0496ad6b64f4d1b8a1f04625bf3020da98&quot;,&quot;911ee02ee82bbaf6f43adbcf6470836bb10e050f205256e119fd58e49e3628ac&quot;,&quot;8a260cb67ca23940e5c52ec38eae902da041371c26f642c291cdd6c55be91eb0&quot;],&quot;type&quot;:&quot;application/wasm&quot;},&quot;index.pck&quot;:{&quot;size&quot;:7765492,&quot;parts&quot;:[&quot;afcaf9fab260e21d71a10e9c885b10296cdfb2a18b9de23c7d630cf7d36c0c8c&quot;,&quot;03c24bbc3785e3774743bbbdd370f8d3f1210338d0d6d99c238031f0c3765fce&quot;,&quot;b8632cf6d72df9b9d492f1dfbe31d21659d01f6e1451bbda73849e325d9e9125&quot;],&quot;type&quot;:&quot;application/octet-stream&quot;}}"></script>
+<script src="index.js"></script>
+<script>
+const config = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":7765492,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+config.persistentPaths = ['/userfs/AshpaperWilds'];
+const engine = new Engine(config);
+const statusPanel = document.getElementById('status');
+const errors = Engine.getMissingFeatures({threads: false});
+if (errors.length) {
+  statusPanel.textContent = '需要 WebGL 2 · Required browser features: ' + errors.join(', ');
+} else {
+  engine.startGame({canvas: document.querySelector('canvas'), onProgress(current,total) {
+    if (total > 0) statusPanel.querySelector('progress').value = current / total;
+  }}).then(() => statusPanel.remove()).catch(error => {
+    console.error(error); statusPanel.textContent = String(error);
+  });
+}
+</script></body></html>
+
